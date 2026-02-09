@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مشفر الضرب</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>مشفر الضرب</h1>
+        <p>
+            خوارزمية تشفير وحيدة الحرف تعتمد على ضرب
+            قيمة الحرف بمفتاح أولي مع 26.
+        </p>
+    </div>
+</section>
+
+<section class="container" style="padding:80px 0">
+    <div class="cipher-box">
+
+        <form method="POST">
+
+            <label>النص</label>
+            <input type="text" name="text" value="{{ text }}" required>
+
+            <label>قيمة المفتاح (يجب أن يكون أوليًا مع 26)</label>
+            <input type="number" name="key" value="{{ key }}" required>
+
+            <label>العملية</label>
+            <select name="mode">
+                <option value="encrypt" {% if mode=='encrypt' %}selected{% endif %}>
+                    تشفير
+                </option>
+                <option value="decrypt" {% if mode=='decrypt' %}selected{% endif %}>
+                    فك التشفير
+                </option>
+            </select>
+
+            <button type="submit" class="cipher-btn" style="width:100%;margin-top:25px">
+                تنفيذ
+            </button>
+
+        </form>
+
+        {% if error %}
+        <div class="result-box" style="background:#fdecea;color:#c0392b">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        {% if result %}
+        <div class="result-box">
+            {{ result }}
+        </div>
+        {% endif %}
+
+    </div>
+</section>
+
+</body>
+</html>

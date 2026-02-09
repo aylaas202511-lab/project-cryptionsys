@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الخوارزميات | المخططات الانسيابية</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+<!-- ===== Header ===== -->
+<header class="header">
+    <div class="container nav">
+        <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            CryptoSys
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/"><i class="fa fa-house"></i> الرئيسية</a></li>
+            <li><a href="/#algorithms"><i class="fa fa-lock"></i> الخوارزميات</a></li>
+            <li><a href="./algorithms_diagrams.html"><i class="fa fa-diagram-project"></i> المخططات</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>مخططات الخوارزميات</h1>
+        <p>
+            شرح مرئي للخوارزميات باستخدام
+            مخططات انسيابية (Flowcharts)
+            مع تعريف ومستوى الأمان لكل خوارزمية.
+        </p>
+    </div>
+</section>
+
+<!-- ===== Algorithms Flowcharts ===== -->
+<section class="algorithms">
+    <div class="container">
+
+        <h2 class="section-title">الخوارزميات</h2>
+
+        <div class="algorithms-grid">
+
+            <!-- ===== Caesar Cipher ===== -->
+            <div class="algo-category">
+                <h3><i class="fa fa-key"></i> مشفر قيصر (Caesar Cipher)</h3>
+
+                <div class="card">
+                    <p>
+                        <strong>التعريف:</strong><br>
+                        خوارزمية تشفير تقليدية تعتمد على
+                        إزاحة الحروف بعدد ثابت داخل الأبجدية.
+                    </p>
+
+                    <p>
+                        <strong>مستوى الأمان:</strong><br>
+                        ضعيف جدًا — يمكن كسره بسهولة
+                        باستخدام هجوم القوة الغاشمة.
+                    </p>
+
+                    <p><strong>المخطط الانسيابي:</strong></p>
+                    <img src="../static/images/caesar_flowchart.png"
+                         alt="Caesar Flowchart"
+                         style="width:100%; margin-top:15px; border-radius:12px;">
+                </div>
+            </div>
+
+            <!-- ===== Vigenere Cipher ===== -->
+            <div class="algo-category">
+                <h3><i class="fa fa-key"></i> مشفر فيجنر (Vigenère Cipher)</h3>
+
+                <div class="card">
+                    <p>
+                        <strong>التعريف:</strong><br>
+                        خوارزمية تشفير متعددة الحروف
+                        تستخدم مفتاحًا نصيًا متكررًا
+                        بطول النص.
+                    </p>
+
+                    <p>
+                        <strong>مستوى الأمان:</strong><br>
+                        متوسط — أقوى من قيصر
+                        لكنه قابل للكسر بالتحليل الإحصائي.
+                    </p>
+
+                    <p><strong>المخطط الانسيابي:</strong></p>
+                    <img src="../static/images/vigenere_flowchart.png"
+                         alt="Vigenere Flowchart"
+                         style="width:100%; margin-top:15px; border-radius:12px;">
+                </div>
+            </div>
+
+            <!-- ===== Transposition Cipher ===== -->
+            <div class="algo-category">
+                <h3><i class="fa fa-random"></i> مشفر المناقلة (Transposition)</h3>
+
+                <div class="card">
+                    <p>
+                        <strong>التعريف:</strong><br>
+                        يعتمد على إعادة ترتيب الحروف
+                        دون تغيير قيمتها.
+                    </p>
+
+                    <p>
+                        <strong>مستوى الأمان:</strong><br>
+                        ضعيف إلى متوسط حسب نوع المفتاح.
+                    </p>
+
+                    <p><strong>المخطط الانسيابي:</strong></p>
+                    <img src="../static/images/transposition_flowchart.png"
+                         alt="Transposition Flowchart"
+                         style="width:100%; margin-top:15px; border-radius:12px;">
+                </div>
+            </div>
+
+            <!-- ===== AES ===== -->
+            <div class="algo-category">
+                <h3><i class="fa fa-shield"></i> AES</h3>
+
+                <div class="card">
+                    <p>
+                        <strong>التعريف:</strong><br>
+                        خوارزمية تشفير حديثة
+                        تعتمد على الكتل (Block Cipher)
+                        وتُستخدم عالميًا.
+                    </p>
+
+                    <p>
+                        <strong>مستوى الأمان:</strong><br>
+                        عالي جدًا — آمنة ومعتمدة
+                        في الأنظمة الحكومية.
+                    </p>
+
+                    <p><strong>المخطط الانسيابي:</strong></p>
+                    <img src="../static/images/aes_flowchart.png"
+                         alt="AES Flowchart"
+                         style="width:100%; margin-top:15px; border-radius:12px;">
+                </div>
+            </div>
+
+            <!-- ===== DES ===== -->
+            <div class="algo-category">
+                <h3><i class="fa fa-shield"></i> DES</h3>
+
+                <div class="card">
+                    <p>
+                        <strong>التعريف:</strong><br>
+                        خوارزمية تشفير كتلية قديمة
+                        تعتمد على 16 جولة تشفير.
+                    </p>
+
+                    <p>
+                        <strong>مستوى الأمان:</strong><br>
+                        ضعيف حاليًا بسبب قصر المفتاح.
+                    </p>
+
+                    <p><strong>المخطط الانسيابي:</strong></p>
+                    <img src="../static/images/des_flowchart.png"
+                         alt="DES Flowchart"
+                         style="width:100%; margin-top:15px; border-radius:12px;">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+    <div class="footer-bottom">
+        © 2026 CryptoSys | جميع الحقوق محفوظة
+    </div>
+</footer>
+
+</body>
+</html>

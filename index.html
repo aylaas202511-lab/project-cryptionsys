@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نظام التشفير | الصفحة الرئيسية</title>
+
+    <!-- Google Font -->
+    
+    <!-- Font Awesome -->
+     <link rel="stylesheet" href="./static/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./static/css/style.css">
+</head>
+
+<body>
+
+<!-- ===== Header ===== -->
+<header class="main-header">
+    <div class="container header-content">
+
+        <!-- Logo -->
+        <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>CryptoSys</span>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <a href="#">الرئيسية</a>
+            <a href="#about">عن الموقع</a>
+            <a href="#algorithms">الخوارزميات</a>
+            <a href="#articles">المقالات</a>
+            <a href="#team">فريق العمل</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="header-actions">
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-telegram"></i>
+            <i class="fa fa-user"></i>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle">
+            <i class="fa fa-bars"></i>
+        </div>
+
+    </div>
+</header>
+
+<script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.navigation');
+
+    menuToggle.addEventListener('click', () => {
+        nav.classList.toggle('active');
+        menuToggle.classList.toggle('open');
+    });
+</script>
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-content">
+
+        <span class="hero-badge">
+            🔐 منصة تشفير تعليمية
+        </span>
+
+        <h1>
+            نظام تشفير متعدد الخوارزميات
+        </h1>
+
+        <p>
+            منصة رقمية احترافية لتشفير وفك تشفير النصوص
+            باستخدام خوارزميات تقليدية وحديثة
+            ضمن واجهة موحدة وسهلة الاستخدام.
+        </p>
+
+        <a href="#algorithms" class="btn-primary">
+            ابدأ التشفير الآن
+        </a>
+
+    </div>
+</section>
+<!-- ===== Goal Section ===== -->
+<section class="goal" id="about">
+    <div class="container">
+        <div class="goal-box">
+
+            <!-- Text Content -->
+            <div class="goal-text">
+                <span class="goal-badge">
+                    <i class="fa fa-bullseye"></i>
+                    هدف الموقع
+                </span>
+
+                <h2>لماذا أُنشئ CryptoSys؟</h2>
+
+                <p>
+                    أُنشئ موقع <strong>CryptoSys</strong> ليكون منصة تعليمية متكاملة
+                    تهدف إلى تبسيط مفاهيم التشفير وفهم الخوارزميات
+                    التقليدية والحديثة بطريقة عملية وتفاعلية.
+                </p>
+
+                <p>
+                    يوفّر الموقع بيئة مناسبة للطلاب والمهتمين
+                    لتجربة الخوارزميات، تحليل آلية عملها،
+                    ومقارنة مستويات الأمان بينها ضمن واجهة موحدة
+                    وسهلة الاستخدام.
+                </p>
+
+                <ul class="goal-list">
+                    <li>
+                        <i class="fa fa-check-circle"></i>
+                        شرح مبسّط للخوارزميات
+                    </li>
+                    <li>
+                        <i class="fa fa-check-circle"></i>
+                        تطبيق عملي مباشر
+                    </li>
+                    <li>
+                        <i class="fa fa-check-circle"></i>
+                        محتوى تعليمي موثوق
+                    </li>
+                    <li>
+                        <i class="fa fa-check-circle"></i>
+                        دعم المفاهيم الأكاديمية
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Icon -->
+            <div class="goal-icon">
+                <i class="fa-solid fa-shield-lock"></i>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== Algorithms ===== -->
+<section class="algorithms" id="algorithms">
+    <div class="container">
+        <h2 class="section-title">الخوارزميات</h2>
+
+        <div class="algorithms-grid">
+
+            <!-- ===== Traditional Ciphers ===== -->
+            <div class="algo-category">
+                <h3><i class="fa fa-key"></i> المشفرات التقليدية</h3>
+
+                <!-- Substitution -->
+                <div class="sub-category">
+                    <h4>مشفرات الاستبدال</h4>
+
+                    <span class="sub-title">وحيدة الحرف</span>
+                    <div class="cards">
+                        <a href="/addition" class="card">مشفر الجمع</a>
+
+                        <a href="/multiplication" class="card">مشفر الضرب</a>
+                        <a href="/general-mono" class="card">تبديل وحيدة الحرف</a>
+                    </div>
+
+                    <span class="sub-title">متعددة الحروف</span>
+                    <div class="cards">
+                     
+                        <a href="/autokey" class="card">المشفر ذاتي التوليد</a>
+                   
+
+                        <a href="/vigenere" class="card">مشفر فيجنر</a>
+
+                        <a href="/otp" class="card">مشفر لمرة واحدة</a>
+
+                    </div>
+                </div>
+
+                <!-- Transposition -->
+                <div class="sub-category">
+                    <h4>مشفرات المناقلة</h4>
+                    <div class="cards">
+                        <a href="/transposition" class="card">مناقلة عديمة المفتاح</a>
+                        <a href="/keyed-transposition" class="card">مناقلة مزودة بمفتاح</a>
+                        <a href="./combined-transposition" class="card">دمج الأسلوبين</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Modern Ciphers ===== -->
+            <div class="algo-category">
+                <h3><i class="fa fa-shield"></i> المشفرات الحديثة</h3>
+                <div class="cards">
+                     <a href="/aes" class="card">AES</a>
+                    <a href="/des" class="card">DES</a>
+               
+                    
+                  
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===== Choose Algorithm ===== -->
+<section class="choose-algo" id="choose-algo">
+    <div class="container">
+
+        <div class="choose-algo-header">
+            <span>اختيار الخوارزمية</span>
+            <h2>كيف تختار الخوارزمية المناسبة؟</h2>
+            <p>
+                دليل مبسّط لاختيار الخوارزمية المثلى حسب البيانات ونوع الاستخدام.
+            </p>
+        </div>
+
+        <div class="choose-algo-grid">
+
+            <!-- Card 1 -->
+            <div class="choose-card">
+                <i class="fa fa-pencil"></i>
+                <h3>تعليمي / تجريبي</h3>
+                <p>
+                    استخدم المشفرات التقليدية البسيطة مثل 
+                    <strong>Caesar</strong> أو <strong>Vigenère</strong> لفهم أساسيات التشفير.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="choose-card">
+                <i class="fa fa-user-shield"></i>
+                <h3>بيانات حساسة</h3>
+                <p>
+                    استخدم خوارزميات حديثة وقوية مثل 
+                    <strong>AES</strong> لضمان أمان البيانات الحساسة.
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="choose-card">
+                <i class="fa fa-bolt"></i>
+                <h3>مفتاح مؤقت / لمرة واحدة</h3>
+                <p>
+                    استخدم <strong>OTP (One-Time Pad)</strong> إذا كنت بحاجة إلى أمان نظري كامل لمرة واحدة.
+                </p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="choose-card">
+                <i class="fa fa-random"></i>
+                <h3>تجارب متقدمة</h3>
+                <p>
+                    استخدم خوارزميات المزج والمناقلات مثل 
+                    <strong>Transposition</strong> و <strong>Autokey</strong> للمستوى المتقدم.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ===== Security Levels ===== -->
+<section class="security" id="security">
+    <div class="container">
+        <h2 class="section-title">مستوى أمان الخوارزميات</h2>
+        <p class="security-intro">
+            يوضح هذا القسم مدى قوة كل خوارزمية تشفير من حيث مقاومة الهجمات الحديثة.
+        </p>
+
+        <div class="security-grid">
+
+            <div class="security-card">
+                <h3>AES</h3>
+                <div class="progress-bar high">
+                    <span style="width: 95%;"></span>
+                </div>
+                <p>خوارزمية حديثة وآمنة جدًا، تستخدم مفاتيح طويلة ومعقدة.</p>
+            </div>
+
+            <div class="security-card">
+                <h3>DES</h3>
+                <div class="progress-bar low">
+                    <span style="width: 40%;"></span>
+                </div>
+                <p>خوارزمية قديمة، لم تعد آمنة بسبب قصر طول المفتاح.</p>
+            </div>
+
+            <div class="security-card">
+                <h3>Vigenère</h3>
+                <div class="progress-bar medium">
+                    <span style="width: 65%;"></span>
+                </div>
+                <p>آمنة ضد الهجمات البسيطة، لكنها قابلة للكسر باستخدام تحليل التكرار.</p>
+            </div>
+
+            <div class="security-card">
+                <h3>OTP (One-Time Pad)</h3>
+                <div class="progress-bar high">
+                    <span style="width: 100%;"></span>
+                </div>
+                <p>خوارزمية نظرية غير قابلة للكسر إذا تم استخدام المفتاح مرة واحدة فقط.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===== Team ===== -->
+<section class="team" id="team">
+    <div class="container">
+        <h2 class="section-title">فريق العمل</h2>
+        <div class="team-grid">
+            
+            <div class="team-card"><i class="fa fa-user"></i> دعاء أبو كشة</div>
+            <div class="team-card"><i class="fa fa-user"></i> راما شيخ قدور</div>
+            <div class="team-card"><i class="fa fa-user"></i> عليا عصفور</div>
+        </div>
+    </div>
+</section>
+<!-- ===== Articles ===== -->
+<section class="articles" id="articles">
+    <div class="container">
+
+        <div class="articles-header">
+            <span>Articles</span>
+            <h2>مقالات التشفير</h2>
+            <p>مقالات تعليمية مبسّطة لفهم أساسيات التشفير وأمن المعلومات</p>
+        </div>
+
+        <div class="articles-grid">
+
+            <article class="article-card">
+                <i class="fa fa-lock"></i>
+                <h3>ما هو التشفير؟</h3>
+                <p>
+                    مقدمة مبسّطة تشرح مفهوم التشفير وأهميته
+                    في حماية البيانات والمعلومات.
+                </p>
+                 <a href="/article">اقرأ المزيد</a>
+
+            </article>
+
+            <article class="article-card">
+                <i class="fa fa-shield-halved"></i>
+                <h3>لماذا AES آمنة؟</h3>
+                <p>
+                    شرح أسباب قوة خوارزمية AES
+                    ولماذا تُستخدم في الأنظمة الحديثة.
+                </p>
+                  <a href="/article">اقرأ المزيد</a>
+            </article>
+
+            <article class="article-card">
+                <i class="fa fa-triangle-exclamation"></i>
+                <h3>أخطاء شائعة في التشفير</h3>
+                <p>
+                    أكثر الأخطاء التي يقع بها المبتدئون
+                    عند استخدام خوارزميات التشفير.
+                </p>
+                 <a href="/article">اقرأ المزيد</a>
+
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+    <div class="container">
+
+        <div class="faq-header">
+            <span>FAQ</span>
+            <h2>الأسئلة الشائعة</h2>
+        </div>
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>ما الفرق بين التشفير والترميز؟</summary>
+                <p>
+                    التشفير يهدف إلى حماية البيانات ولا يمكن فكّه إلا باستخدام مفتاح،
+                    بينما الترميز يهدف إلى تمثيل البيانات ولا يوفّر أمانًا.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>هل خوارزمية DES آمنة؟</summary>
+                <p>
+                    لا، تعتبر DES غير آمنة حاليًا بسبب قصر طول المفتاح
+                    ويمكن كسرها باستخدام الهجمات الحديثة.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>لماذا تُعتبر AES آمنة؟</summary>
+                <p>
+                    لأنها تستخدم مفاتيح طويلة وتراكيب رياضية معقّدة
+                    ولم تُكتشف لها ثغرات عملية حتى الآن.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>ما هو OTP ولماذا يُعد آمنًا؟</summary>
+                <p>
+                    OTP يستخدم مفتاحًا عشوائيًا بطول الرسالة ويُستخدم مرة واحدة فقط،
+                    مما يجعله غير قابل للكسر نظريًا.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>هل الموقع مخصص للطلاب فقط؟</summary>
+                <p>
+                    لا، الموقع موجّه للطلاب، الباحثين، والمهتمين بعلم التشفير
+                    بمختلف مستوياتهم.
+                </p>
+            </details>
+
+        </div>
+    </div>
+</section>
+<!-- ===== Scientific References ===== -->
+<section class="references" id="references">
+    <div class="container">
+
+        <!-- Header -->
+        <div class="section-header">
+            <span>References</span>
+            <h2>المراجع العلمية الموثوقة</h2>
+            <p>
+                مصادر أكاديمية ورسمية معتمدة لفهم علم التشفير
+                والخوارزميات المستخدمة في أمن المعلومات
+            </p>
+        </div>
+
+        <div class="references-grid">
+
+            <!-- ===== Official Standards ===== -->
+            <div class="reference-box">
+                <h3>
+                    <i class="fa fa-certificate"></i>
+                    المعايير الرسمية
+                </h3>
+
+                <ul>
+                    <li>
+                        <a href="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197-upd1.pdf" target="_blank">
+                            معيار AES الرسمي – NIST FIPS 197
+                        </a>
+                        <p>
+                            الوثيقة الرسمية لخوارزمية AES الصادرة عن
+                            المعهد الوطني للمعايير والتقنية (NIST).
+                        </p>
+                    </li>
+
+                    <li>
+                        <a href="https://csrc.nist.gov/pubs/fips/197/final" target="_blank">
+                            صفحة AES في NIST CSRC
+                        </a>
+                        <p>
+                            المصدر الرسمي لمواصفات التشفير المعتمدة
+                            عالميًا في الأنظمة الحديثة.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ===== Academic Books ===== -->
+            <div class="reference-box">
+                <h3>
+                    <i class="fa fa-book"></i>
+                    كتب أكاديمية
+                </h3>
+
+                <ul>
+                    <li>
+                        <a href="https://www.schneier.com/books/applied_cryptography/" target="_blank">
+                            Applied Cryptography – Bruce Schneier
+                        </a>
+                        <p>
+                            أحد أشهر كتب التشفير، يشرح الخوارزميات
+                            والمفاهيم النظرية والتطبيقية بعمق.
+                        </p>
+                    </li>
+
+                    <li>
+                        <a href="https://www.springer.com/gp/book/9780387234731" target="_blank">
+                            Encyclopedia of Cryptography and Security
+                        </a>
+                        <p>
+                            موسوعة علمية شاملة تغطي مفاهيم التشفير
+                            وأمن المعلومات.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ===== Research Papers ===== -->
+            <div class="reference-box">
+                <h3>
+                    <i class="fa fa-flask"></i>
+                    أبحاث علمية
+                </h3>
+
+                <ul>
+                    <li>
+                        <a href="https://arxiv.org/abs/1003.4085" target="_blank">
+                            Comparative Study of DES, 3DES and AES
+                        </a>
+                        <p>
+                            دراسة مقارنة بين أشهر خوارزميات التشفير
+                            من حيث الأمان والأداء.
+                        </p>
+                    </li>
+
+                    <li>
+                        <a href="https://arxiv.org/abs/1804.00200" target="_blank">
+                            Impact of Quantum Computing on Cryptography
+                        </a>
+                        <p>
+                            بحث يوضح تأثير الحوسبة الكمية
+                            على الخوارزميات التقليدية.
+                        </p>
+                    </li>
+
+                    <li>
+                        <a href="https://arxiv.org/abs/2202.02826" target="_blank">
+                            Post-Quantum Cryptography
+                        </a>
+                        <p>
+                            مرجع حديث يشرح تقنيات التشفير
+                            المقاومة للحوسبة الكمية.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <!-- About -->
+        <div class="footer-box">
+            <h4>عن الموقع</h4>
+            <p>
+                CryptoSys منصة رقمية تتيح تشفير وفك تشفير النصوص باستخدام خوارزميات تقليدية وحديثة ضمن واجهة موحدة، سريعة، وسهلة الاستخدام.
+
+
+            </p>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-box">
+            <h4>روابط سريعة</h4>
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#algorithms">الخوارزميات</a></li>
+                <li><a href="#team">فريق العمل</a></li>
+                <li><a href="#">المقالات</a></li>
+            </ul>
+        </div>
+
+        <!-- Algorithms -->
+        <div class="footer-box">
+            <h4>الخوارزميات</h4>
+            <ul>
+                <li>AES</li>
+                <li>DES</li>
+                <li>Vigenère</li>
+                <li>Transposition</li>
+                <li>Diffie-Hellman</li>
+            </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-box">
+            <h4>النشرة البريدية</h4>
+            <p>اشترك ليصلك كل جديد حول التشفير</p>
+            <form class="newsletter">
+                <input type="email" placeholder="بريدك الإلكتروني">
+                <button type="submit">
+                    <i class="fa fa-paper-plane"></i> اشتراك
+                </button>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Social -->
+    <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+        © 2026 CryptoSys | جميع الحقوق محفوظة
+    </div>
+</footer>
+
+</body>
+</html>
